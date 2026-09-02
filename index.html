@@ -110,7 +110,7 @@
   }
   .inline-link:hover{text-decoration-color:var(--ink);text-underline-offset:4px}
 
-  /* ---------- section label ---------- */
+  /* ---------- section label + filter ---------- */
   .label{
     display:flex;align-items:center;gap:16px;
     margin:clamp(56px,10vh,92px) 0 clamp(24px,3vw,32px);
@@ -118,6 +118,25 @@
     letter-spacing:.01em;
   }
   .label::after{content:"";flex:1;height:1px;background:var(--line)}
+
+  /* filter row — its own line, left aligned, clear pills */
+  .filters{
+    display:flex;align-items:center;gap:8px;flex-wrap:wrap;
+    margin:0 0 clamp(30px,4vw,44px);
+  }
+  .filter{
+    font-family:inherit;font-size:13px;font-weight:500;color:var(--gray);
+    background:transparent;border:1px solid var(--line);cursor:pointer;
+    padding:7px 15px;border-radius:100px;line-height:1;letter-spacing:0;
+    transition:color .18s var(--ease),background .18s var(--ease),border-color .18s var(--ease);
+  }
+  .filter:hover{color:var(--ink);border-color:rgba(0,0,0,.22)}
+  .filter.is-active{color:var(--paper);background:var(--ink);border-color:var(--ink)}
+  .filter.is-active:hover{background:#000}
+
+  .card.is-hidden{display:none}
+  .fade-in{animation:fadeCard .45s var(--ease) both}
+  @keyframes fadeCard{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
 
   /* ---------- selected work — stacked rows (text left, image right) ---------- */
   .work{display:flex;flex-direction:column;gap:clamp(52px,8vh,104px)}
@@ -150,6 +169,12 @@
   }
   .thumb-inner{position:absolute;inset:0;transition:transform .5s var(--ease)}
   .thumb-img{width:100%;height:100%;object-fit:cover;display:block}
+  /* Away — cover placeholder until the composed hero is made */
+  .thumb--ph{background:var(--paper-2);border:1px dashed rgba(0,0,0,.16);display:flex;align-items:center;justify-content:center}
+  .thumb--ph .ph-mini{display:flex;flex-direction:column;align-items:center;gap:9px;color:var(--gray-2)}
+  .thumb--ph .ph-mini svg{width:26px;height:26px;opacity:.55}
+  .thumb--ph .ph-mini span{font-size:12.5px;font-weight:500;letter-spacing:.01em}
+
   .thumb--shot{border:none;overflow:visible;aspect-ratio:auto;border-radius:0}
   .thumb--shot .thumb-inner{position:static}
   .thumb--shot .thumb-img{width:100%;height:auto;filter:drop-shadow(0 22px 40px rgba(0,0,0,.14))}
@@ -335,9 +360,15 @@
     <!-- selected work -->
     <div class="label reveal d4">Things I've built</div>
 
+    <div class="filters reveal d4" role="tablist" aria-label="Filter work by type">
+      <button class="filter is-active" type="button" data-filter="all" role="tab" aria-selected="true">All</button>
+      <button class="filter" type="button" data-filter="b2b" role="tab" aria-selected="false">B2B</button>
+      <button class="filter" type="button" data-filter="consumer" role="tab" aria-selected="false">Consumer</button>
+    </div>
+
     <section class="work">
 
-      <a class="card reveal d4" href="work-designing-for-ai.html">
+      <a class="card reveal d4" data-cat="b2b" href="work-designing-for-ai.html">
         <div class="card-text">
           <h3 class="card-title">Designing for AI to build</h3>
           <span class="rule"></span>
@@ -349,7 +380,7 @@
         </div>
       </a>
 
-      <a class="card reveal d5" href="work-sales-team-app.html">
+      <a class="card reveal d5" data-cat="b2b" href="work-sales-team-app.html">
         <div class="card-text">
           <h3 class="card-title">Sales Team App</h3>
           <span class="rule"></span>
@@ -361,7 +392,7 @@
         </div>
       </a>
 
-      <a class="card reveal d6" href="work-meethushh.html">
+      <a class="card reveal d6" data-cat="consumer" href="work-meethushh.html">
         <div class="card-text">
           <h3 class="card-title">Meet Hushh</h3>
           <span class="rule"></span>
@@ -370,6 +401,18 @@
         </div>
         <div class="thumb thumb--shot">
           <div class="thumb-inner"><img class="thumb-img" src="assets/hushh-cover.svg" alt="Meet Hushh — small-group meetups app" /></div>
+        </div>
+      </a>
+
+      <a class="card reveal d6" data-cat="consumer" href="work-away.html">
+        <div class="card-text">
+          <h3 class="card-title">Away, reimagined</h3>
+          <span class="rule"></span>
+          <span class="card-label">AI travel · heyaway.ai</span>
+          <p class="card-out">An AI-native reimagining of flight booking as a friend who finds and negotiates your best all-in price, so the price you see is the price you pay. I designed the whole trust-first flow, from a one-line ask to a live negotiation to a few honest choices.</p>
+        </div>
+        <div class="thumb thumb--shot">
+          <div class="thumb-inner"><img class="thumb-img" src="assets/away-hero.webp" alt="Away — AI travel booking, the negotiate-first home screen" /></div>
         </div>
       </a>
 
@@ -423,5 +466,33 @@
       Resume
     </a>
   </nav>
+
+  <script>
+    (function(){
+      var buttons = document.querySelectorAll('.filter');
+      var cards = document.querySelectorAll('.work .card');
+      buttons.forEach(function(btn){
+        btn.addEventListener('click', function(){
+          var f = btn.dataset.filter;
+          buttons.forEach(function(b){
+            var on = b === btn;
+            b.classList.toggle('is-active', on);
+            b.setAttribute('aria-selected', on ? 'true' : 'false');
+          });
+          cards.forEach(function(card){
+            var show = f === 'all' || card.dataset.cat === f;
+            if(show){
+              card.classList.remove('is-hidden');
+              card.classList.remove('fade-in');
+              void card.offsetWidth; // restart the fade
+              card.classList.add('fade-in');
+            } else {
+              card.classList.add('is-hidden');
+            }
+          });
+        });
+      });
+    })();
+  </script>
 </body>
 </html>
