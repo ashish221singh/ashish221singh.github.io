@@ -12,19 +12,20 @@ f:I[97367,["$2","$3","$4"],"OutletBoundary"]
 14:I[97367,["$2","$3","$4"],"$13"]
 15:"MetadataBoundary"
 16:I[97367,["$2","$3","$4"],"$15"]
+17:I[27201,["$2","$3","$4"],"IconMark"]
 :HL["/_next/static/chunks/1_uqa-h_rgdnm.css","style"]
 a:X
 d:X
 d:C
 e:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","main",null,{"className":"hero-canvas"}],null,["$","$Lf",null,{"children":["$","$10",null,{"name":"Next.MetadataOutlet","children":"$@11"}]}]]}],"p":"$@12","v":null,"s":"$a"}}]]
 b:[["children",{"s":"/_not-found","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L6",null,{"parallelRouterKey":"children","template":["$","$L7",null,{}]}]]}],"p":"$@c","v":"$d","s":"$a"},"c":"$Qe"}]]
-0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/1_uqa-h_rgdnm.css","precedence":"next"}],["$","script","script-0",{"src":"/_next/static/chunks/30nhyetzpeohx.js","async":true}],["$","script","script-1",{"src":"/_next/static/chunks/35yeg0me28w5l.js","async":true}],["$","script","script-2",{"src":"/_next/static/chunks/38-60h4rxrb7r.js","async":true}]],["$","html",null,{"lang":"en","data-scroll-behavior":"smooth","suppressHydrationWarning":true,"children":[["$","head",null,{"children":["$","script",null,{"dangerouslySetInnerHTML":{"__html":"try{var theme=localStorage.getItem('portfolio-theme');if(theme==='light'||theme==='dark')document.documentElement.dataset.theme=theme}catch(e){}"}}]}],["$","body",null,{"children":[["$","$L5",null,{}],["$","$L6",null,{"parallelRouterKey":"children","template":["$","$L7",null,{}],"notFound":[["$","main",null,{"className":"hero-canvas"}],[]]}],["$","$L8",null,{}]]}]]}]]}],"p":"$@9","v":null,"s":"$a"},"c":"$Qb"},"h":{"r":["$","$1","h",{"children":[["$","meta",null,{"name":"robots","content":"noindex"}],["$","$L14",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L16",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$10",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Ashish Portfolio"}]]}]}],null]}],null]}],"p":"$@17","v":null,"s":"$a"}},"a":"$@18","u":"$@19","b":"bcXytZrUESAAWAvzNjx7S"}
+0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/1_uqa-h_rgdnm.css","precedence":"next"}],["$","script","script-0",{"src":"/_next/static/chunks/30nhyetzpeohx.js","async":true}],["$","script","script-1",{"src":"/_next/static/chunks/35yeg0me28w5l.js","async":true}],["$","script","script-2",{"src":"/_next/static/chunks/38-60h4rxrb7r.js","async":true}]],["$","html",null,{"lang":"en","data-scroll-behavior":"smooth","suppressHydrationWarning":true,"children":[["$","head",null,{"children":["$","script",null,{"dangerouslySetInnerHTML":{"__html":"try{var theme=localStorage.getItem('portfolio-theme');if(theme==='light'||theme==='dark')document.documentElement.dataset.theme=theme}catch(e){}"}}]}],["$","body",null,{"children":[["$","$L5",null,{}],["$","$L6",null,{"parallelRouterKey":"children","template":["$","$L7",null,{}],"notFound":[["$","main",null,{"className":"hero-canvas"}],[]]}],["$","$L8",null,{}]]}]]}]]}],"p":"$@9","v":null,"s":"$a"},"c":"$Qb"},"h":{"r":["$","$1","h",{"children":[["$","meta",null,{"name":"robots","content":"noindex"}],["$","$L14",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L16",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$10",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Ashish Portfolio"}],["$","link","1",{"rel":"icon","href":"/favicon.ico?favicon.09pz_5v23jlma.ico","sizes":"64x64","type":"image/x-icon"}],["$","link","2",{"rel":"icon","href":"/icon.svg?icon.3_f55d2mcpz12.svg","sizes":"any","type":"image/svg+xml"}],["$","link","3",{"rel":"apple-touch-icon","href":"/apple-icon.png?apple-icon.3t1k03rmxwyqy.png","sizes":"180x180","type":"image/png"}],["$","$L17","4",{}]]}]}],null]}],null]}],"p":"$@18","v":null,"s":"$a"}},"a":"$@19","u":"$@1a","b":"9cQCgDxgzykjvcNKZnEjV"}
 11:null
 a:300
-19:true
+1a:true
 a:C
-18:0
+19:0
 c:"$undefined"
 9:"$undefined"
-17:"$undefined"
+18:"$undefined"
 12:"$undefined"
