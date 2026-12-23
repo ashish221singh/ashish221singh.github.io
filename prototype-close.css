@@ -1,0 +1,25 @@
+.prototype-close { display: none; }
+@media (min-width:700px) and (hover:hover), (min-width:1000px) {
+  .prototype-close {
+    position: fixed;
+    top: 24px;
+    right: 24px;
+    display: grid;
+    place-items: center;
+    width: 44px;
+    height: 44px;
+    box-sizing: border-box;
+    border-radius: 50%;
+    border: 1px solid #ffffff38;
+    background: #ffffff0d;
+    color: #faf9f6;
+    z-index: 10;
+  }
+  :root[data-theme="light"] .prototype-close {
+    border-color: #19191838;
+    background: #19191808;
+    color: #191918;
+  }
+  .prototype-close:hover { border-color: currentColor; }
+  .prototype-close:focus-visible { outline: 2px solid currentColor; outline-offset: 4px; }
+}

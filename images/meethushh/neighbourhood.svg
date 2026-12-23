@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1040" height="540" viewBox="0 0 1040 540">
+  <defs>
+    <pattern id="blocks" width="164" height="114" patternUnits="userSpaceOnUse" patternTransform="rotate(-19)">
+      <rect width="164" height="114" fill="#faf8f1"/>
+      <g fill="#ebe7dd">
+        <rect width="72" height="47" x="5" y="5" rx="7"/>
+        <rect width="72" height="47" x="87" y="5" rx="7"/>
+        <rect width="102" height="47" x="5" y="62" rx="7"/>
+        <rect width="42" height="47" x="117" y="62" rx="7"/>
+      </g>
+      <path d="M17 35V17h46m34 25h31V15M19 95h56m55-22v23h17" stroke="#ded9ce" stroke-width="9" fill="none" opacity=".68"/>
+    </pattern>
+    <g id="tree">
+      <ellipse cy="4" rx="7" ry="6" fill="#95b999"/>
+      <circle r="7" fill="#a6cbae"/>
+      <circle cx="-2" cy="-2" r="4" fill="#b4d7b5"/>
+    </g>
+    <g id="grove">
+      <use xlink:href="#tree"/>
+      <use xlink:href="#tree" x="14" y="9"/>
+      <use xlink:href="#tree" x="11" y="-10"/>
+      <use xlink:href="#tree" x="29" y="2"/>
+    </g>
+    <path id="roads" d="M-20 262L242 172Q264 164 274 187L420 560M-40 410L249 312Q303 293 335 329L511 521M-5 20L138 93Q162 105 174 137L253 368Q267 408 229 422L-20 508M763 -20L851 239Q860 261 890 251L1070 190M641 -10L782 411Q791 436 822 424L1070 339M562 304L1050 137M933 560L770 80Q763 62 787 54L1010 -24"/>
+  </defs>
+  <rect width="1040" height="540" fill="url(#blocks)"/>
+  <g fill="#cee4c8" stroke="#faf8f1" stroke-width="9">
+    <path d="M-20 21L136 101Q156 111 162 131L189 206L-20 276Z"/>
+    <rect x="632" y="48" width="142" height="123" rx="15" transform="rotate(-19 703 110)"/>
+    <path d="M1048 343L921 388Q891 396 901 425L953 570H1060Z"/>
+    <rect x="252" y="429" width="102" height="139" rx="14" transform="rotate(-19 303 498)"/>
+  </g>
+  <path d="M-35 492C151 481 65 325 241 289S341 75 505 73S591 215 579 387S485 556 553 600" stroke="#b0d9ea" stroke-width="56" fill="none"/>
+  <g fill="none">
+    <use xlink:href="#roads" stroke="#dedad0" stroke-width="22"/>
+    <use xlink:href="#roads" stroke="#fffdf6" stroke-width="18"/>
+    <use xlink:href="#roads" stroke="#eee8d9" stroke-width="2"/>
+  </g>
+  <g stroke="#f9faf0" stroke-width="4" fill="none">
+    <path d="M-10 118L50 145L147 112M50 145L21 260M648 129L755 93L775 149M919 409Q1023 410 998 560"/>
+    <circle cx="50" cy="145" r="22" fill="#c0dcbc"/>
+  </g>
+  <use xlink:href="#grove" x="14" y="92"/><use xlink:href="#grove" x="75" y="182"/>
+  <use xlink:href="#grove" x="112" y="140"/><use xlink:href="#tree" x="146" y="191"/>
+  <use xlink:href="#grove" x="282" y="460"/><use xlink:href="#grove" x="326" y="510"/>
+  <use xlink:href="#grove" x="658" y="95"/><use xlink:href="#grove" x="703" y="147"/>
+  <use xlink:href="#grove" x="973" y="394"/><use xlink:href="#grove" x="933" y="432"/>
+  <use xlink:href="#tree" x="1019" y="450"/>
+</svg>

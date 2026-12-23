@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="900" viewBox="0 0 1200 900">
+  <defs><radialGradient id="bg" cx="80%" cy="15%" r="100%"><stop stop-color="#e3e7dc"/><stop offset="1" stop-color="#bdc6b4"/></radialGradient></defs>
+  <rect width="1200" height="900" fill="url(#bg)"/>
+  <g fill="none" stroke="#344332" stroke-opacity=".13"><circle cx="1010" cy="130" r="210"/><circle cx="1010" cy="130" r="300"/><circle cx="1010" cy="130" r="390"/></g>
+  <g font-family="Arial, Helvetica, sans-serif" fill="#253122">
+    <text x="100" y="130" font-size="32" letter-spacing="-1">Yestraze</text>
+    <text x="100" y="460" font-size="96" letter-spacing="-5">Coming soon.</text>
+    <text x="104" y="522" font-size="27" fill="#53604e">The case study is on its way.</text>
+    <path d="M100 718H1100" stroke="#253122" stroke-opacity=".25"/>
+    <text x="100" y="780" font-size="25">yestraze.com</text>
+    <path d="M1050 785l32-32m-30 0h30v30" fill="none" stroke="#253122" stroke-width="3"/>
+  </g>
+</svg>
