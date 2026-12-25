@@ -1,6 +1,7 @@
-:HL["/_next/static/chunks/44apf0axr52jp.css","style"]
+:HL["/_next/static/chunks/1l_gen3kuig3p.css","style"]
+:HL["/_next/static/chunks/1el69rmejl2mx.css","style"]
 :HL["/_next/static/chunks/3-p_4b_3bs-0d.css","style"]
-:HL["/_next/static/chunks/2m-n8creun_r_.css","style"]
+:HL["/_next/static/chunks/0mn9242rhd1rn.css","style"]
 :HL["/_next/static/chunks/1r9-42q58xziq.css","style"]
 :HL["/images/beatroute/brands/godrej-agrovet.webp","image"]
 :HL["/images/beatroute/brands/hero-motocorp.webp","image"]
@@ -10,4 +11,4 @@
 3:[["children",{"s":"__PAGE__","h":160}]]
 2:[["children",{"s":{"n":"slug","t":"d","k":"beatroute-sfa","s":[]},"h":96,"c":"$Q3"}]]
 1:[["children",{"s":"work","h":96,"c":"$Q2"}]]
-0:{"b":"0MNp9QTsmOphISMlZINjp","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"i6PKAiMelgRCTwLuL28iH","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
